@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" width="100%" height="300">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0f172a" />
+      <stop offset="50%" stop-color="#1e293b" />
+      <stop offset="100%" stop-color="#0f3460" />
+    </linearGradient>
+    <linearGradient id="pillGrad1" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.25" />
+      <stop offset="100%" stop-color="#818cf8" stop-opacity="0.15" />
+    </linearGradient>
+    <linearGradient id="pillGrad2" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#2dd4bf" stop-opacity="0.2" />
+      <stop offset="100%" stop-color="#38bdf8" stop-opacity="0.1" />
+    </linearGradient>
+    <linearGradient id="accentLine" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38bdf8" />
+      <stop offset="50%" stop-color="#2dd4bf" />
+      <stop offset="100%" stop-color="#818cf8" />
+    </linearGradient>
+  </defs>
+
+  <!-- Background -->
+  <rect width="1200" height="300" rx="16" fill="url(#bgGrad)" />
+
+  <!-- Subtle Background Grid / Flow Lines (behind text) -->
+  <g opacity="0.12" stroke="#38bdf8" stroke-width="1" fill="none">
+    <path d="M 0 60 Q 300 20 600 60 T 1200 60">
+      <animate attributeName="d" values="M 0 60 Q 300 20 600 60 T 1200 60; M 0 60 Q 300 100 600 60 T 1200 60; M 0 60 Q 300 20 600 60 T 1200 60" dur="8s" repeatCount="indefinite" />
+    </path>
+    <path d="M 0 240 Q 300 280 600 240 T 1200 240">
+      <animate attributeName="d" values="M 0 240 Q 300 280 600 240 T 1200 240; M 0 240 Q 300 200 600 240 T 1200 240; M 0 240 Q 300 280 600 240 T 1200 240" dur="10s" repeatCount="indefinite" />
+    </path>
+  </g>
+
+  <!-- Dynamic Animated Floating Pills (positioned away from center text) -->
+  <g>
+    <rect x="40" y="32" width="140" height="30" rx="15" fill="url(#pillGrad1)" stroke="#38bdf8" stroke-opacity="0.35" stroke-width="1">
+      <animate attributeName="y" values="32;24;32" dur="5s" repeatCount="indefinite" />
+    </rect>
+    <text x="110" y="51" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="12" fill="#7dd3fc" text-anchor="middle" opacity="0.85">
+      Enrollment
+      <animate attributeName="y" values="51;43;51" dur="5s" repeatCount="indefinite" />
+    </text>
+
+    <rect x="1000" y="36" width="160" height="30" rx="15" fill="url(#pillGrad2)" stroke="#2dd4bf" stroke-opacity="0.35" stroke-width="1">
+      <animate attributeName="y" values="36;46;36" dur="6s" repeatCount="indefinite" />
+    </rect>
+    <text x="1080" y="55" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="12" fill="#5eead4" text-anchor="middle" opacity="0.85">
+      Claims Adjudication
+      <animate attributeName="y" values="55;65;55" dur="6s" repeatCount="indefinite" />
+    </text>
+
+    <rect x="60" y="232" width="165" height="30" rx="15" fill="url(#pillGrad2)" stroke="#2dd4bf" stroke-opacity="0.3" stroke-width="1">
+      <animate attributeName="y" values="232;224;232" dur="7s" repeatCount="indefinite" />
+    </rect>
+    <text x="142" y="251" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="12" fill="#5eead4" text-anchor="middle" opacity="0.85">
+      Payer Administration
+      <animate attributeName="y" values="251;243;251" dur="7s" repeatCount="indefinite" />
+    </text>
+
+    <rect x="980" y="228" width="180" height="30" rx="15" fill="url(#pillGrad1)" stroke="#818cf8" stroke-opacity="0.35" stroke-width="1">
+      <animate attributeName="y" values="228;238;228" dur="5.5s" repeatCount="indefinite" />
+    </rect>
+    <text x="1070" y="247" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="12" fill="#a5b4fc" text-anchor="middle" opacity="0.85">
+      Eligibility Verification
+      <animate attributeName="y" values="247;257;247" dur="5.5s" repeatCount="indefinite" />
+    </text>
+  </g>
+
+  <!-- Foreground Title & Subtitle (rendered last so never obscured) -->
+  <g>
+    <rect x="200" y="72" width="800" height="156" rx="14" fill="#0f172a" fill-opacity="0.65" stroke="url(#accentLine)" stroke-opacity="0.4" stroke-width="1.5" />
+    <text x="600" y="132" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="36" font-weight="700" fill="#f8fafc" text-anchor="middle" letter-spacing="0.5">
+      Awesome Vision &amp; Dental Benefits
+    </text>
+    <text x="600" y="170" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="22" font-weight="600" fill="#38bdf8" text-anchor="middle">
+      Administration Ecosystem
+    </text>
+    <line x1="420" y1="188" x2="780" y2="188" stroke="url(#accentLine)" stroke-width="2" stroke-linecap="round" />
+    <text x="600" y="210" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="14" fill="#cbd5e1" text-anchor="middle">
+      Curated SaaS Platforms &amp; Open-Source Projects for Enrollment, Claims &amp; Payer Workflows
+    </text>
+  </g>
+</svg>
