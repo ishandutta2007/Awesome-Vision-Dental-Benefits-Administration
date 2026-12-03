@@ -123,22 +123,22 @@ If you'd like to support ongoing curation and maintenance, you can [☕ Buy me a
 
 ## 🛠️ Open-Source GitHub Projects
 
-- **[dentned](https://github.com/davidegironi/dentned)** [![GitHub stars](https://img.shields.io/github/stars/davidegironi/dentned?style=social&color=white)](https://github.com/davidegironi/dentned/stargazers)  
+- **[dentned](https://github.com/davidegironi/dentned)** [![GitHub_Stars](https://img.shields.io/github/stars/davidegironi/dentned?style=social&color=white)](https://github.com/davidegironi/dentned/stargazers)  
   Open-source dental practice management system (PHP / .NET + MS SQL Server) supporting multi-computer client-server architecture, patient treatments, appointments, and PDF invoice generation. **Provider-side**, not employer benefits administration.
 
-- **[OpenDentist](https://github.com/clawnify/OpenDentist)** [![GitHub stars](https://img.shields.io/github/stars/clawnify/OpenDentist?style=social&color=white)](https://github.com/clawnify/OpenDentist/stargazers)  
+- **[OpenDentist](https://github.com/clawnify/OpenDentist)** [![GitHub_Stars](https://img.shields.io/github/stars/clawnify/OpenDentist?style=social&color=white)](https://github.com/clawnify/OpenDentist/stargazers)  
   Modern open-source dental practice management software (React, TypeScript, Hono, SQLite) featuring a multi-room agenda, patient charts, treatment plans, clinical notes, and billing. **Provider-side** clinical software.
 
-- **[openIMIS](https://github.com/openimis/openimis-dist_dkr)** [![GitHub stars](https://img.shields.io/github/stars/openimis/openimis-dist_dkr?style=social&color=white)](https://github.com/openimis/openimis-dist_dkr/stargazers)  
+- **[openIMIS](https://github.com/openimis/openimis-dist_dkr)** [![GitHub_Stars](https://img.shields.io/github/stars/openimis/openimis-dist_dkr?style=social&color=white)](https://github.com/openimis/openimis-dist_dkr/stargazers)  
   Open-source (AGPL-3.0) health financing and social protection administration platform used in 14+ countries; supports beneficiary enrollment, contribution management, claims submission and adjudication, and payment processing. **Not specific to dental or vision**—designed for national health insurance and social protection schemes, primarily in low- and middle-income countries. No U.S. employer benefits workflows, carrier integrations, or vision/dental-specific benefit structures.
 
-- **[CloudHealthOffice](https://github.com/aurelianware/cloudhealthoffice)** [![GitHub stars](https://img.shields.io/github/stars/aurelianware/cloudhealthoffice?style=social&color=white)](https://github.com/aurelianware/cloudhealthoffice/stargazers)  
+- **[CloudHealthOffice](https://github.com/aurelianware/cloudhealthoffice)** [![GitHub_Stars](https://img.shields.io/github/stars/aurelianware/cloudhealthoffice?style=social&color=white)](https://github.com/aurelianware/cloudhealthoffice/stargazers)  
   Source-available (BSL 1.1) healthcare payer administration platform with claims adjudication, benefit engine, and eligibility services; includes support for **dental synthetic claims** in its adjudication pipeline. Kubernetes-first with FHIR R4 and X12 integration surfaces. **Payer-side infrastructure**, not employer benefits enrollment—relevant for organizations building claims processing capabilities, not for HR teams selecting dental/vision plans.
 
-- **[Claims_adjudication](https://github.com/harshvs4/Claims_adjudication)** [![GitHub stars](https://img.shields.io/github/stars/harshvs4/Claims_adjudication?style=social&color=white)](https://github.com/harshvs4/Claims_adjudication/stargazers)  
+- **[Claims_adjudication](https://github.com/harshvs4/Claims_adjudication)** [![GitHub_Stars](https://img.shields.io/github/stars/harshvs4/Claims_adjudication?style=social&color=white)](https://github.com/harshvs4/Claims_adjudication/stargazers)  
   Multi-agent health insurance claims adjudication system (Python) utilizing specialized AI agents to evaluate medical necessity, check policy compliance, detect fraud, and deliver auditable decisions.
 
-- **[Cloud Dental Office](https://github.com/aurelianware/clouddentaloffice)** [![GitHub stars](https://img.shields.io/github/stars/aurelianware/clouddentaloffice?style=social&color=white)](https://github.com/aurelianware/clouddentaloffice/stargazers)  
+- **[Cloud Dental Office](https://github.com/aurelianware/clouddentaloffice)** [![GitHub_Stars](https://img.shields.io/github/stars/aurelianware/clouddentaloffice?style=social&color=white)](https://github.com/aurelianware/clouddentaloffice/stargazers)  
   Source-available (BSL 1.1) dental practice management platform built with .NET 8 and Blazor Server; includes patient scheduling, 837D claim generation, 270/271 eligibility verification, and 835 ERA processing. **Provider-side**, not employer benefits administration—useful for dental practices managing claims, not for HR teams administering employee benefit plans.
 
 
